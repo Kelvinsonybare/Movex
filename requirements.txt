@@ -1,0 +1,2 @@
+# Optional production WSGI server. Local operation uses Python standard library only.
+waitress>=3,<4
