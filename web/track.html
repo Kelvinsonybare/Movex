@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track a parcel · Movex</title>
+<meta name="description" content="Movex makes sending a parcel across Lagos simple: book a pickup, follow it on the move, and know the moment it lands. A design concept and working demo.">
+<meta name="theme-color" content="#FFC700">
+<link rel="icon" href="brand/movex-app-icon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/movex-app-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/movex-app-icon-180.png">
+<meta property="og:title" content="Movex · Book it. Track it. Done.">
+<meta property="og:description" content="Parcel delivery across Lagos, made simple. Design concept and working demo.">
+<meta property="og:image" content="brand/movex-app-icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Movex home"><img src="brand/movex-logo-horizontal-full.svg" alt="Movex" width="200" height="50"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#services">Services</a><a href="/#how">How it works</a><a href="/#business">Business</a><a href="track.html" aria-current="page">Track</a>
+      <a class="btn sm" href="dashboard.html">Open dashboard</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero" aria-labelledby="t">
+  <div class="wrap"><span class="kicker">No guesswork</span><h1 id="t">Where's my<br>parcel?</h1><p>Enter the tracking ID from your booking to see every step, from booked to delivered.</p></div>
+  <div class="danfo" aria-hidden="true"></div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="track-box" style="background:var(--chalk)">
+      <div>
+        <span class="kicker">Track a parcel</span>
+        <h2>Enter your ID.</h2>
+        <form class="track-form" data-track-form="#trackResult" role="search" aria-label="Track a parcel">
+          <label for="trackId" style="position:absolute;left:-999px">Tracking ID</label>
+          <input id="trackId" name="id" placeholder="e.g. MX-1042" autocomplete="off" spellcheck="false" autofocus>
+          <button class="btn" type="submit">Track <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <p class="hint">Demo IDs: <button type="button" data-demo-id="MX-1042">MX-1042</button>, <button type="button" data-demo-id="MX-2088">MX-2088</button>, <button type="button" data-demo-id="MX-3301">MX-3301</button>. Deliveries you book in the demo dashboard can be tracked here too.</p>
+      </div>
+      <div class="result" id="trackResult" aria-live="polite"><div class="empty"><p>Your parcel's journey will show here.</p></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="brand/movex-logo-horizontal-reverse.svg" alt="Movex" width="160" height="40"><p>Book it. Track it. Done.<br>Parcel delivery across Lagos, made simple.</p></div>
+    <div><h4>Movex</h4><a href="/#services">Services</a><a href="/#how">How it works</a><a href="/#business">Business</a><a href="track.html">Track a parcel</a></div>
+    <div><h4>Account</h4><a href="dashboard.html">Dashboard</a><a href="dashboard.html#new">Book a delivery</a></div>
+    <p class="legal"><span>Movex is a design concept with a working demo. No real courier, payment or GPS is connected.</span><span>Brand &amp; product design: Kelvin Sonybare</span></p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

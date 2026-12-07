@@ -1,6 +1,18 @@
-# Movex | Website, accounts and delivery workspace
+# Movex
 
-A functional full-stack starter expanded from the supplied movex-preview.html. The white/forest-green design, parcel hero and original marketing sections are retained, with linked public pages and a database-backed customer dashboard.
+**Book it. Track it. Done.** Parcel delivery across Lagos, made simple. A design concept with a working demo.
+
+- **Live demo website:** the `web/` folder (static: home, tracking, demo dashboard). Deployed on Vercel via `vercel.json`.
+- **Brand identity:** `brand/` holds the Lagos Yellow logo pack (`brand/logo`, SVG + PNG), the guidelines PDF and the scripts that build them.
+- **Full-stack app:** the Python server below (accounts, database, booking workspace), restyled in the same brand.
+
+Brand colours: Danfo Yellow `#FFC700`, Asphalt `#111111`, Chalk `#FAFAF7`, Go Green `#16A34A` (delivered only). Type: Archivo Black for display, Inter for text.
+
+---
+
+## Full-stack app: website, accounts and delivery workspace
+
+A functional full-stack starter expanded from the supplied movex-preview.html. Restyled in the Lagos Yellow brand (logo, colours and type); the original marketing sections and parcel hero are retained, with linked public pages and a database-backed customer dashboard.
 
 **Not a deployed delivery service.** Accounts, booking requests, tracking records and support enquiries work when this server runs. Real courier dispatch, GPS, payments, rates and service coverage are not connected. This build has not received an independent production security audit.
 

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movex · Book it. Track it. Done.</title>
+<meta name="description" content="Movex makes sending a parcel across Lagos simple: book a pickup, follow it on the move, and know the moment it lands. A design concept and working demo.">
+<meta name="theme-color" content="#FFC700">
+<link rel="icon" href="brand/movex-app-icon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/movex-app-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/movex-app-icon-180.png">
+<meta property="og:title" content="Movex · Book it. Track it. Done.">
+<meta property="og:description" content="Parcel delivery across Lagos, made simple. Design concept and working demo.">
+<meta property="og:image" content="brand/movex-app-icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Movex home"><img src="brand/movex-logo-horizontal-full.svg" alt="Movex" width="200" height="50"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a><a href="#how">How it works</a><a href="#business">Business</a><a href="track.html">Track</a>
+      <a class="btn sm" href="dashboard.html">Open dashboard</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="speed" aria-hidden="true"><i style="width:300px"></i><i style="width:220px;margin-left:80px"></i><i style="width:260px;margin-left:40px"></i></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker">Moving Lagos forward</span>
+      <h1 id="heroTitle"><span>Book it.</span><span>Track it.</span><span>Done.</span></h1>
+      <p class="lead">Send a parcel across Lagos without the back-and-forth. Book a pickup in a minute, follow it on the move, and know the moment it lands.</p>
+      <div class="ctas">
+        <a class="btn" href="dashboard.html#new">Book a delivery <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="track.html">Track a parcel</a>
+      </div>
+      <p class="note"><span>Pickup from your door</span><span>Live status updates</span><span>Personal &amp; business</span></p>
+    </div>
+
+    <div class="ticket" aria-label="Example delivery MX-1042, on the move from Yaba to Lekki Phase 1">
+      <div class="ticket-head"><div><small>Tracking ID</small><b>MX-1042</b></div><span class="status">On the move</span></div>
+      <div class="route" aria-hidden="true">
+        <svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid meet">
+          <path id="road" d="M48 140 C 120 140, 120 60, 200 70 S 300 120, 352 44" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+          <circle cx="48" cy="140" r="9" fill="#111"/><circle cx="352" cy="44" r="11" fill="#FFC700" stroke="#111" stroke-width="4"/>
+          <g font-family="Inter,sans-serif" font-weight="700" font-size="13"><rect x="20" y="152" width="58" height="22" rx="11" fill="#fff" stroke="#111" stroke-width="2"/><text x="49" y="167" text-anchor="middle">Yaba</text>
+          <rect x="296" y="8" width="102" height="22" rx="11" fill="#fff" stroke="#111" stroke-width="2"/><text x="347" y="23" text-anchor="middle">Lekki Phase 1</text></g>
+          <g id="heroVan">
+            <rect x="-22" y="-22" width="44" height="44" rx="12" fill="#FFC700" stroke="#111" stroke-width="3"/>
+            <path d="M-13 -6 h15 v12 h-15z M2 -2 h7 l4 4 v4 h-11z" fill="#111"/><circle cx="-7" cy="8" r="3.4" fill="#111" stroke="#FFC700" stroke-width="1.6"/><circle cx="8" cy="8" r="3.4" fill="#111" stroke="#FFC700" stroke-width="1.6"/>
+            <animateMotion dur="2.4s" begin="0s" fill="freeze" keyPoints="0;0;0.58" keyTimes="0;0.25;1" calcMode="spline" keySplines="0 0 1 1;.2 .9 .3 1"><mpath href="#road"/></animateMotion>
+          </g>
+        </svg>
+      </div>
+      <ol class="legs"><li class="done"><i></i>Booked</li><li class="done"><i></i>Picked up</li><li class="now"><i></i>On the move</li><li><i></i>Delivered</li></ol>
+      <div class="eta"><div><span class="muted">Arriving</span><b>Today, 4:30 pm</b></div><div style="text-align:right"><span class="muted">Parcel</span><b>Medium</b></div></div>
+    </div>
+  </div>
+  <div class="danfo" aria-hidden="true"></div>
+</section>
+
+<section class="block" id="services" aria-labelledby="svcTitle">
+  <div class="wrap">
+    <div class="head rise"><div><span class="kicker">What we move</span><h2 id="svcTitle">Small parcels.<br>Big days.</h2></div><p class="muted">One simple way to send the things that matter, whether it is a gift across town or forty orders before close of business.</p></div>
+    <div class="cards">
+      <article class="card rise"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span><h3>Everyday sends</h3><p>Documents, gifts, a forgotten charger. Book a pickup from your door and send it on its way.</p><a href="dashboard.html#new">Send a parcel <span aria-hidden="true">→</span></a></article>
+      <article class="card dark rise"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 9h18v11H3zM7 9V5h10v4"/><path d="M3 13h18"/></svg></span><h3>Business, moving</h3><p>Keep every customer order in one list, from first pickup to final handover. Export it when you need to.</p><a href="#business">See how it works <span aria-hidden="true">→</span></a></article>
+      <article class="card rise"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg></span><h3>Always in the loop</h3><p>Every parcel has a tracking ID. Look it up any time and see exactly where it is up to.</p><a href="track.html">Track a parcel <span aria-hidden="true">→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="block on-ink" id="how" aria-labelledby="howTitle">
+  <div class="wrap">
+    <div class="head rise"><div><span class="kicker" style="color:var(--yellow)">No wahala</span><h2 id="howTitle">Three steps.<br>Then it moves.</h2></div><a class="btn yellow on-dark" href="dashboard.html#new">Let's move <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <ol class="steps">
+      <li class="rise"><b>01</b><h3>Tell us where</h3><p>Add the pickup, the drop-off and who is receiving it. Pick a parcel size.</p></li>
+      <li class="rise"><b>02</b><h3>We pick it up</h3><p>Check the details, confirm, and get a tracking ID straight away.</p></li>
+      <li class="rise"><b>03</b><h3>Watch it land</h3><p>Follow every step, from picked up to delivered, in your dashboard.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="track" aria-labelledby="trackTitle">
+  <div class="wrap">
+    <div class="track-box rise">
+      <div>
+        <span class="kicker">Where's my parcel?</span>
+        <h2 id="trackTitle">Track it in seconds.</h2>
+        <form class="track-form" data-track-form="#homeResult" role="search" aria-label="Track a parcel">
+          <label class="sr" for="homeId" style="position:absolute;left:-999px">Tracking ID</label>
+          <input id="homeId" name="id" placeholder="Enter a tracking ID, e.g. MX-1042" autocomplete="off" spellcheck="false">
+          <button class="btn" type="submit">Track <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+        <p class="hint">Demo IDs: <button type="button" data-demo-id="MX-1042">MX-1042</button>, <button type="button" data-demo-id="MX-2088">MX-2088</button>, <button type="button" data-demo-id="MX-3301">MX-3301</button>. Sample data, no live courier.</p>
+      </div>
+      <div class="result" id="homeResult" aria-live="polite"><div class="empty"><p>Your parcel's journey will show here.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="business" aria-labelledby="bizTitle" style="padding-top:20px">
+  <div class="wrap biz">
+    <div class="rise">
+      <span class="kicker">For business</span>
+      <div class="head" style="margin:0"><h2 id="bizTitle">Run your deliveries from one list.</h2></div>
+      <ul>
+        <li>Book many deliveries without retyping addresses: save them once.</li>
+        <li>Search and filter every order by status or recipient.</li>
+        <li>Export to CSV for your records.</li>
+        <li>Notifications when something changes.</li>
+      </ul>
+      <a class="btn" href="dashboard.html">Open the demo dashboard <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="dash-peek rise" aria-hidden="true">
+      <div class="bar"><span>Shipments</span><span>3 active</span></div>
+      <table><thead><tr><th>ID</th><th>To</th><th>Status</th></tr></thead>
+      <tbody><tr><td>MX-1042</td><td>Lekki Phase 1</td><td><span class="status">On the move</span></td></tr><tr><td>MX-2088</td><td>Surulere</td><td><span class="status delivered">Delivered</span></td></tr><tr><td>MX-3301</td><td>Ikoyi</td><td><span class="status booked">Booked</span></td></tr><tr><td>MX-3307</td><td>Ajah</td><td><span class="status booked">Booked</span></td></tr></tbody></table>
+    </div>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="ctaTitle">
+  <div class="speed" aria-hidden="true" style="top:auto;bottom:70px"><i style="width:340px"></i><i style="width:240px;margin-left:100px"></i></div>
+  <div class="wrap"><h2 id="ctaTitle">Your next move<br>starts here.</h2><a class="btn" href="dashboard.html#new">Book a delivery <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="danfo" aria-hidden="true"></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="brand/movex-logo-horizontal-reverse.svg" alt="Movex" width="160" height="40"><p>Book it. Track it. Done.<br>Parcel delivery across Lagos, made simple.</p></div>
+    <div><h4>Movex</h4><a href="#services">Services</a><a href="#how">How it works</a><a href="#business">Business</a><a href="track.html">Track a parcel</a></div>
+    <div><h4>Account</h4><a href="dashboard.html">Dashboard</a><a href="dashboard.html#new">Book a delivery</a></div>
+    <p class="legal"><span>Movex is a design concept with a working demo. No real courier, payment or GPS is connected.</span><span>Brand &amp; product design: Kelvin Sonybare</span></p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

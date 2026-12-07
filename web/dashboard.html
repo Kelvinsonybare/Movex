@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · Movex</title>
+<meta name="description" content="The Movex demo dashboard: book deliveries, follow their status and keep every shipment in one list.">
+<meta name="theme-color" content="#111111">
+<meta name="robots" content="noindex">
+<link rel="icon" href="brand/movex-app-icon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/movex-app-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="brand/movex-app-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dash">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="side on-ink" aria-label="Dashboard">
+    <a class="logo" href="/" aria-label="Movex home"><img src="brand/movex-logo-horizontal-reverse.svg" alt="Movex" width="170" height="42"></a>
+    <nav class="side-nav">
+      <a href="#overview" data-tab="overview"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></svg>Overview</a>
+      <a href="#shipments" data-tab="shipments"><svg viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg>Shipments</a>
+      <a href="#new" data-tab="new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New delivery</a>
+    </nav>
+    <div class="demo-note"><b>Demo workspace</b><p>Everything you add is saved only in this browser. No real courier, payment or GPS is connected.</p><button class="link" id="resetDemo">Clear demo data</button></div>
+  </aside>
+
+  <main id="main" class="main">
+    <header class="dash-top"><div><span class="kicker">Demo workspace</span><h1 id="pageTitle">Overview</h1></div><a class="btn sm" href="#new" data-tab-link="new">New delivery <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></header>
+
+    <section class="tab" id="tab-overview" aria-labelledby="pageTitle">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid2">
+        <div class="panel"><div class="panel-head"><h2>Active shipments</h2><a href="#shipments" data-tab-link="shipments">View all →</a></div><div id="activeList"></div></div>
+        <div class="panel yellow"><h2>Send something today?</h2><p>Book a pickup in under a minute. You'll get a tracking ID straight away.</p><a class="btn" href="#new" data-tab-link="new">Book a delivery</a></div>
+      </div>
+    </section>
+
+    <section class="tab" id="tab-shipments" hidden>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="vh">Search shipments</span><input id="q" type="search" placeholder="Search by ID, place or recipient"></label>
+        <div class="chips" role="group" aria-label="Filter by status" id="filters">
+          <button class="chip" aria-pressed="true" data-f="all">All</button><button class="chip" aria-pressed="false" data-f="active">Active</button><button class="chip" aria-pressed="false" data-f="3">Delivered</button><button class="chip" aria-pressed="false" data-f="cancelled">Cancelled</button>
+        </div>
+        <button class="btn ghost sm" id="csv">Export CSV</button>
+      </div>
+      <div class="table-wrap"><table class="ship-table"><thead><tr><th scope="col">ID</th><th scope="col">Route</th><th scope="col">Recipient</th><th scope="col">Size</th><th scope="col">Status</th><th scope="col"><span class="vh">Open</span></th></tr></thead><tbody id="rows"></tbody></table></div>
+      <p class="empty-note" id="noRows" hidden>No shipments match. Try another filter.</p>
+    </section>
+
+    <section class="tab" id="tab-new" hidden>
+      <form class="book panel" id="bookForm" novalidate>
+        <div class="steps-bar" aria-hidden="true"><span class="on">1 Route</span><span>2 Recipient</span><span>3 Parcel</span></div>
+        <fieldset><legend>Where is it going?</legend>
+          <div class="row2">
+            <label>Pickup area<select name="from" required><option value="">Choose…</option></select></label>
+            <label>Drop-off area<select name="to" required><option value="">Choose…</option></select></label>
+          </div>
+          <label>Pickup address<input name="addr" required placeholder="House number, street, landmark"></label>
+        </fieldset>
+        <fieldset><legend>Who is receiving it?</legend>
+          <div class="row2">
+            <label>Recipient name<input name="recipient" required autocomplete="off" placeholder="e.g. Tolu Adeyemi"></label>
+            <label>Recipient phone<input name="phone" required inputmode="tel" placeholder="e.g. 0803 000 0000"></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>What are you sending?</legend>
+          <div class="sizes" role="radiogroup" aria-label="Parcel size">
+            <label><input type="radio" name="size" value="Small" checked><span><b>Small</b>Fits in a bag. Documents, phones.</span></label>
+            <label><input type="radio" name="size" value="Medium"><span><b>Medium</b>Shoebox size. Clothes, gifts.</span></label>
+            <label><input type="radio" name="size" value="Large"><span><b>Large</b>Up to a carton. Orders, stock.</span></label>
+          </div>
+          <label>Pickup date<input name="date" type="date" required></label>
+        </fieldset>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <div class="form-actions"><button class="btn" type="submit">Review and book <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </form>
+    </section>
+  </main>
+</div>
+
+<dialog id="detail" aria-labelledby="dTitle"><div class="dlg"><button class="x" data-close aria-label="Close">×</button><div id="detailBody"></div></div></dialog>
+<dialog id="confirm" aria-labelledby="cTitle"><div class="dlg"><button class="x" data-close aria-label="Close">×</button><div id="confirmBody"></div></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>
